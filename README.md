@@ -56,4 +56,3 @@
 
 ---
 
-<p align="center">🌀 <i>thanks for reading this far. the repo remembers.</i> 🌀</p>
